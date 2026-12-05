@@ -1,0 +1,31 @@
+{
+  "name": "bitcot-lambda-functions",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-apigatewaymanagementapi": "^3.1185.0",
+    "@aws-sdk/client-dynamodb": "^3.1185.0",
+    "@aws-sdk/client-lambda": "^3.1185.0",
+    "@aws-sdk/client-secrets-manager": "^3.1185.0",
+    "@aws-sdk/lib-dynamodb": "^3.1185.0",
+    "aws-jwt-verify": "^5.2.1",
+    "graphql": "^16.15.0",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.164",
+    "@types/node": "^26.6.11",
+    "@types/pg": "^8.23.1",
+    "serverless": "^4.48.0",
+    "typescript": "^7.0.2"
+  }
+}
