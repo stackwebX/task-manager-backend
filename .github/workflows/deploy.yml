@@ -1,8 +1,3 @@
-cd "$HOME\task-manager-backend"
-
-New-Item -ItemType Directory -Force -Path .github\workflows | Out-Null
-
-@'
 name: Bitcot Task Manager CI-CD
 
 on:
@@ -372,8 +367,3 @@ jobs:
           echo "- GraphQL smoke tests passed" >> "$GITHUB_STEP_SUMMARY"
           echo "- React frontend deployed" >> "$GITHUB_STEP_SUMMARY"
           echo "- CloudFront cache refreshed" >> "$GITHUB_STEP_SUMMARY"
-'@ | Set-Content .\.github\workflows\deploy.yml -Encoding Ascii
-
-Write-Host "GitHub Actions workflow created successfully!" -ForegroundColor Green
-
-code .\.github\workflows\deploy.yml
